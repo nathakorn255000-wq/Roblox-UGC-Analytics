@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+assets/original_screenshots/*
+!assets/original_screenshots/README.md
+
